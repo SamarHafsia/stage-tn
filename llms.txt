@@ -1,0 +1,8 @@
+# Stage.tn
+
+Stage.tn est une plateforme tunisienne de recherche de stages et d'offres de projets de fin d'etudes (PFE) pour les etudiants.
+Elle aide les etudiants a decouvrir des opportunites de stage en Tunisie.
+
+## Pages
+- [Accueil](https://stage-tn.vercel.app/)
+- [Offres de stage](https://stage-tn.vercel.app/offre.html)

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /admin1.html
+
+Sitemap: https://stage-tn.vercel.app/sitemap.xml
